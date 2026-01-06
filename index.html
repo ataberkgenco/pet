@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskbar Pet - Your Digital Companion</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🐾 Taskbar Pet</div>
+        <div class="links">
+            <a href="#features">Features</a>
+            <a href="#download" class="btn-primary-small">Get Early Access</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <span class="badge">New on Product Hunt 🚀</span>
+            <h1>Bring Your Taskbar to <span class="gradient-text">Life</span></h1>
+            <p class="subtitle">A cute, non-intrusive companion that walks on your Windows taskbar. Customize it, love
+                it, and let it brighten your workflow.</p>
+
+            <div class="cta-group">
+                <a href="./Taskbar Pet Setup 1.0.0.exe" class="btn-primary"
+                    style="text-decoration: none; display: inline-block;">Download for Windows</a>
+                <button class="btn-secondary">View on Product Hunt</button>
+            </div>
+            <p class="small-text">Version 1.0 • Windows 10/11 • Free</p>
+        </div>
+
+        <!-- Live Demo Container on the web page itself! -->
+        <div class="hero-image-container">
+            <div class="mock-desktop">
+                <div class="mock-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="window-body">
+                        <p>Coding late at night...</p>
+                        <p>Compiling...</p>
+                        <p class="code-success">Success!</p>
+                    </div>
+                </div>
+                <!-- The Taskbar -->
+                <div class="mock-taskbar">
+                    <div class="start-btn">🪟</div>
+                    <div class="icons">
+                        <div class="icon active"></div>
+                        <div class="icon"></div>
+                        <div class="icon"></div>
+                    </div>
+                    <!-- The Pet in the browser representation -->
+                    <div id="web-pet" class="pet-demo">🐈</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section id="features">
+        <div class="feature-grid">
+            <div class="feature-card">
+                <div class="icon-box">🎨</div>
+                <h3>Fully Customizable</h3>
+                <p>Don't like cats? Upload any <strong>GIF</strong> or <strong>PNG</strong> to create your own unique
+                    companion.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-box">🤫</div>
+                <h3>Polite Mode</h3>
+                <p>Detects when you are gaming or watching a movie full-screen and automatically hides.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon-box">⚡</div>
+                <h3>Lightweight</h3>
+                <p>Uses minimal resources (<1% CPU) so your PC stays fast while your friend stays cute.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <h2>Ready to adopt?</h2>
+        <p>Join thousands of users making their desktops happier.</p>
+        <a href="./Taskbar Pet Setup 1.0.0.exe" class="btn-primary large"
+            style="text-decoration: none; display: inline-block;">Download Now (v1.0.0)</a>
+    </section>
+
+    <footer>
+        <p>Made with ❤️ by Antigravity using Electron.</p>
+        <div class="socials">
+            <a href="#">Twitter</a>
+            <a href="#">Product Hunt</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
